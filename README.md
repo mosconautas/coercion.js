@@ -1,4 +1,6 @@
-# Plugin de plugin (in progress)
+# Plugin de coercion (in alpha)
+
+Este pacote é baseado no conceito do `@angular/cdk/coercion` para fazer a coerção de tipos de dados. Por exemplo, quando possui um parâmetro que pode ser tanto uma lista quanto um valor individual, você pode fazer uma coerção do tipo para lista sem precisar fazer uma verificação de tipo.
 
 ## Instalação
 
@@ -6,7 +8,7 @@ Para instalar o plugin, basta executar o seguinte comando:
 
 ```bash
 npm config set @mosconautas:registry https://npm.pkg.github.com/mosconautas
-npm install @mosconautas/plugin
+npm install @mosconautas/coercion
 ```
 
 ## Contribuindo
