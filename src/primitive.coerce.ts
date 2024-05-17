@@ -1,5 +1,5 @@
-import { DateTimeFns } from "@mosconautas/datetime";
-import type { ICoerce } from "../coerce";
+import { DateTimeFns } from "@mosconautas/time";
+import type { ICoerce } from "./coerce";
 
 export class PrimitiveCoerce implements ICoerce {
     public static readonly instance = new PrimitiveCoerce();

@@ -1,6 +1,6 @@
 {
     "name": "@mosconautas/coercion",
-    "version": "0.0.1-alpha.0",
+    "version": "0.0.1-alpha.2",
     "main": "src/index.ts",
     "types": "src/index.ts",
     "keywords": [],
@@ -21,7 +21,6 @@
         "format": "npx @biomejs/biome format --write ."
     },
     "devDependencies": {
-        "@google-cloud/firestore": "^7.6.0",
         "@swc/jest": "^0.2.27",
         "@types/jest": "^29.5.6",
         "@types/node": "^20.4.4",
@@ -30,7 +29,7 @@
         "typescript": "^5.1.6"
     },
     "dependencies": {
-        "@mosconautas/datetime": "^0.0.1-alpha.0",
-        "@mosconautas/test": "^0.0.1-alpha.0"
+        "@mosconautas/test": "^0.0.1-alpha.1",
+        "@mosconautas/time": "^0.0.1-alpha.2"
     }
 }

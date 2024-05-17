@@ -1,1 +1,1 @@
-export * from "./coerce-mock";
+export * from "./coerce.mock";
